@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{% block title %}{{ site_config.get('meta_title') or brand.meta.title }}{% endblock %}</title>
 <meta name="description" content="{% block description %}{{ site_config.get('meta_description') or brand.meta.description }}{% endblock %}">
-{% if site_config.get('naver_verification') %}<meta name="naver-site-verification" content="{{ site_config.get('naver_verification') }}">{% endif %}
+{% set naver_v = site_config.get('naver_verification') or brand.meta.naver_verification %}{% if naver_v %}<meta name="naver-site-verification" content="{{ naver_v }}">{% endif %}
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{ self.title() }}">
 <meta property="og:description" content="{{ self.description() }}">

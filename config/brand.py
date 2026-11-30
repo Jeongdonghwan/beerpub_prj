@@ -201,7 +201,7 @@ BRAND = {
     "meta": {
         "title": "맥주엔딹 — 안주가 맛있는 맥주 프랜차이즈",
         "description": "소자본으로 시작하는 맥주펍 창업. 3일 교육으로 전 메뉴 마스터, 투명한 창업비용 공개. 맥주엔딹이 당신의 성공창업을 함께합니다.",
-        "naver_verification": "",          # [확인필요]
+        "naver_verification": "4dffd1e21488b5f8331e5619c66efac395d3e005",
         "og_image": "/static/images/og_default.png",
     },
 }
