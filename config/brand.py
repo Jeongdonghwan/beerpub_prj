@@ -201,9 +201,7 @@ BRAND = {
     # 쓸 수 있는 자리: {brand} {name} {phone} {region} {channel}
     # 한글 1자 = 2바이트, 90바이트 넘으면 장문(LMS) 요금으로 발송됨
     "sms": {
-        "admin": "[{brand}] 가맹문의 접수
-{name} {phone}
-지역 {region} / 경로 {channel}",
+        "admin": "[{brand}] 가맹문의 접수\n{name} {phone}\n지역 {region} / 경로 {channel}",
     },
 
     # ---------- SEO ----------
