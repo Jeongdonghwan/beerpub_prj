@@ -197,12 +197,13 @@ BRAND = {
         "yellow": "#FFD34D",              # 다크 배경 위 보조 강조
     },
 
-    # ---------- 문의 접수 문자 (알리고) ----------
-    # 쓸 수 있는 자리: {brand} {tel} {name} {phone} {region} {channel}
+    # ---------- 문의 접수 시 담당자 알림 문자 (알리고) ----------
+    # 쓸 수 있는 자리: {brand} {name} {phone} {region} {channel}
     # 한글 1자 = 2바이트, 90바이트 넘으면 장문(LMS) 요금으로 발송됨
     "sms": {
-        "customer": "[{brand}] {name}님, 가맹문의가 접수되었습니다. 담당자가 곧 연락드리겠습니다.",
-        "admin": "[{brand}] 가맹문의 접수\n{name} {phone}\n지역 {region} / 경로 {channel}",
+        "admin": "[{brand}] 가맹문의 접수
+{name} {phone}
+지역 {region} / 경로 {channel}",
     },
 
     # ---------- SEO ----------
